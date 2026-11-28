@@ -2,7 +2,7 @@
   "schema": 10,
   "blizzardId": 7332859,
   "name": "Chubby Cheekz",
-  "level": 52,
+  "level": 53,
   "race": "Troll",
   "raceId": 8,
   "className": "Warrior",
@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1795843059000,
+  "lastLogin": 1795886776000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -218,11 +218,11 @@
       "slot": "TRINKET_1",
       "slotName": "Trinket 1",
       "inventoryType": "TRINKET",
-      "id": 270226,
-      "name": "Golden Banana",
+      "id": 11122,
+      "name": "Carrot on a Stick",
       "quality": "UNCOMMON",
       "ilvl": 50,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_24.jpg",
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_54.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -314,29 +314,29 @@
   "averageIlvl": 46,
   "gearscore": 518,
   "stats": {
-    "health": 3255,
+    "health": 3331,
     "power": 100,
     "powerType": "Rage",
-    "strength": 177,
-    "agility": 80,
-    "stamina": 225,
+    "strength": 179,
+    "agility": 81,
+    "stamina": 227,
     "intellect": 26,
-    "spirit": 59,
+    "spirit": 60,
     "spellPower": 0,
     "healing": 0,
     "spellCrit": 0,
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 510,
-    "meleeCrit": 9.7,
+    "attackPower": 517,
+    "meleeCrit": 9.46,
     "meleeHaste": 0,
-    "rangedCrit": 3.62,
-    "armor": 4508,
+    "rangedCrit": 3.38,
+    "armor": 4510,
     "defense": 302,
-    "dodge": 6.38,
-    "parry": 12.61,
-    "block": 12.68
+    "dodge": 6.14,
+    "parry": 12.41,
+    "block": 12.48
   },
   "talents": [
     {
@@ -359,7 +359,7 @@
         {
           "id": 164,
           "name": "Fury",
-          "points": 7,
+          "points": 8,
           "talents": [
             {
               "id": 105939,
@@ -372,8 +372,8 @@
               "id": 105937,
               "spellId": 12322,
               "name": "Unbridled Wrath",
-              "description": "Gives you a 24% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
-              "rank": 2
+              "description": "Gives you a 36% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
+              "rank": 3
             }
           ]
         },
@@ -556,7 +556,7 @@
       ]
     ]
   },
-  "fetchedAt": 1795885189404,
+  "fetchedAt": 1795906337266,
   "fromCache": false,
   "raceRanks": null
 }
