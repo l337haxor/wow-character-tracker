@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1795925732000,
+  "lastLogin": 1795982975000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -234,11 +234,11 @@
       "slot": "TRINKET_2",
       "slotName": "Trinket 2",
       "inventoryType": "TRINKET",
-      "id": 17774,
-      "name": "Mark of the Chosen",
+      "id": 11122,
+      "name": "Carrot on a Stick",
       "quality": "UNCOMMON",
-      "ilvl": 48,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_talisman_08.jpg",
+      "ilvl": 50,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_54.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -312,7 +312,7 @@
     }
   ],
   "averageIlvl": 47,
-  "gearscore": 525,
+  "gearscore": 526,
   "stats": {
     "health": 3299,
     "power": 100,
@@ -329,14 +329,14 @@
     "spellPenetration": 0,
     "manaRegen": 0,
     "attackPower": 526,
-    "meleeCrit": 10.5,
+    "meleeCrit": 10.62,
     "meleeHaste": 0,
-    "rangedCrit": 4.46,
+    "rangedCrit": 4.54,
     "armor": 4568,
-    "defense": 306,
-    "dodge": 6.1,
-    "parry": 12.37,
-    "block": 12.44
+    "defense": 308,
+    "dodge": 6.18,
+    "parry": 12.45,
+    "block": 12.52
   },
   "talents": [
     {
@@ -556,7 +556,7 @@
       ]
     ]
   },
-  "fetchedAt": 1795959370087,
+  "fetchedAt": 1795989087611,
   "fromCache": false,
   "raceRanks": null
 }
