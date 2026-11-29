@@ -2,7 +2,7 @@
   "schema": 10,
   "blizzardId": 7332859,
   "name": "Chubby Cheekz",
-  "level": 53,
+  "level": 54,
   "race": "Troll",
   "raceId": 8,
   "className": "Warrior",
@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1795919238000,
+  "lastLogin": 1795925732000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -122,11 +122,11 @@
       "slot": "LEGS",
       "slotName": "Legs",
       "inventoryType": "LEGS",
-      "id": 19124,
-      "name": "Slagplate Leggings",
+      "id": 21316,
+      "name": "Leggings of the Ursa",
       "quality": "UNCOMMON",
-      "ilvl": 48,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_04.jpg",
+      "ilvl": 55,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_mail_10.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -311,32 +311,32 @@
       "socketBonus": null
     }
   ],
-  "averageIlvl": 46,
-  "gearscore": 519,
+  "averageIlvl": 47,
+  "gearscore": 525,
   "stats": {
-    "health": 3341,
+    "health": 3299,
     "power": 100,
     "powerType": "Rage",
-    "strength": 175,
-    "agility": 81,
-    "stamina": 228,
-    "intellect": 26,
-    "spirit": 60,
+    "strength": 182,
+    "agility": 83,
+    "stamina": 218,
+    "intellect": 27,
+    "spirit": 61,
     "spellPower": 0,
     "healing": 0,
-    "spellCrit": 0,
+    "spellCrit": 1,
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 509,
-    "meleeCrit": 9.62,
+    "attackPower": 526,
+    "meleeCrit": 10.5,
     "meleeHaste": 0,
-    "rangedCrit": 3.62,
-    "armor": 4510,
-    "defense": 307,
-    "dodge": 6.34,
-    "parry": 12.61,
-    "block": 12.68
+    "rangedCrit": 4.46,
+    "armor": 4568,
+    "defense": 306,
+    "dodge": 6.1,
+    "parry": 12.37,
+    "block": 12.44
   },
   "talents": [
     {
@@ -359,7 +359,7 @@
         {
           "id": 164,
           "name": "Fury",
-          "points": 8,
+          "points": 9,
           "talents": [
             {
               "id": 105939,
@@ -372,8 +372,8 @@
               "id": 105937,
               "spellId": 12322,
               "name": "Unbridled Wrath",
-              "description": "Gives you a 36% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
-              "rank": 3
+              "description": "Gives you a 48% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
+              "rank": 4
             }
           ]
         },
@@ -528,7 +528,7 @@
       ],
       [
         7,
-        14875
+        14787
       ],
       [
         8,
@@ -556,7 +556,7 @@
       ]
     ]
   },
-  "fetchedAt": 1795924201689,
+  "fetchedAt": 1795959370087,
   "fromCache": false,
   "raceRanks": null
 }
