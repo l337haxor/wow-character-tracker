@@ -5,7 +5,7 @@
 
 **Character:** level 56 Troll Warrior · 917 completed quests · 31 active quests
 
-**Armory fetched:** 2026-11-30 14:52 UTC · **Quest export saved:** 2026-11-30 14:50 UTC
+**Armory fetched:** 2026-11-30 15:50 UTC · **Quest export saved:** 2026-11-30 14:50 UTC
 
 **Weapon:** Fist of the Damned · **Off-hand/shield:** Putridus Wall
 
