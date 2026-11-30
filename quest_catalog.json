@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sourceNote": "Community WoW Forever databases, updated 2026-11-27. Latest active quest additions checked against Icy Veins; quest state from local export.",
+  "sourceNote": "Community WoW Forever databases; updated 2026-11-30. Quest titles checked against Questing.wiki and Kovarel; notes are summaries, not live-verified. Quest states from local export.",
   "quests": [
     {
       "id": 196,
@@ -195,6 +195,14 @@
       "source": "https://db.icy-veins.com/wow-forever/quests/624"
     },
     {
+      "id": 625,
+      "name": "Cortello's Riddle",
+      "zone": "Dustwallow Marsh",
+      "type": "travel",
+      "note": "Find the Musty Scroll at 31.1, 66.1",
+      "source": "https://questing.wiki/wow-forever/quests/625/"
+    },
+    {
       "id": 628,
       "name": "Excelsior",
       "zone": "Stranglethorn Vale",
@@ -331,6 +339,14 @@
       "source": "https://questing.wiki/wow-forever/quests/782/"
     },
     {
+      "id": 974,
+      "name": "Finding the Source",
+      "zone": "Un'Goro Crater",
+      "type": "field",
+      "note": "Locate the hot spot at Fire Plume Ridge; return to Krakle",
+      "source": "https://questing.wiki/wow-forever/quests/974/"
+    },
+    {
       "id": 1048,
       "name": "Into The Scarlet Monastery",
       "zone": "Scarlet Monastery",
@@ -361,6 +377,14 @@
       "type": "travel",
       "note": "Collect ten dream dust from Swamp whelps and return to Booty Bay",
       "source": "https://questing.wiki/wow-forever/quests/1116/"
+    },
+    {
+      "id": 1123,
+      "name": "Rabine Saturna",
+      "zone": "Moonglade",
+      "type": "travel",
+      "note": "Visit Rabine Saturna at 51.6, 44.8",
+      "source": "https://questing.wiki/wow-forever/quests/1123/"
     },
     {
       "id": 1137,
@@ -419,6 +443,22 @@
       "source": "https://questing.wiki/wow-forever/quests/1430/"
     },
     {
+      "id": 1445,
+      "name": "The Temple of Atal'Hakkar",
+      "zone": "Sunken Temple",
+      "type": "dungeon",
+      "note": "Collect the required Atal'ai tablets; turn in to Fel'zerul",
+      "source": "https://questing.wiki/wow-forever/quests/1445/"
+    },
+    {
+      "id": 1446,
+      "name": "Jammal'an the Prophet",
+      "zone": "Sunken Temple",
+      "type": "dungeon",
+      "note": "Defeat Jammal'an; return to Atal'ai Exile in Hinterlands",
+      "source": "https://questing.wiki/wow-forever/quests/1446/"
+    },
+    {
       "id": 1712,
       "name": "Cyclonian",
       "zone": "Alterac Mountains",
@@ -473,6 +513,14 @@
       "type": "field",
       "note": "Recover the stolen orders from Swamp Talker and return to Fallen Hero of the Horde",
       "source": "https://db.icy-veins.com/wow-forever/quests/2623"
+    },
+    {
+      "id": 2641,
+      "name": "Sprinkle's Secret Ingredient",
+      "zone": "Hinterlands",
+      "type": "field",
+      "note": "Collect Violet Tragan; return to Sprinkle in Gadgetzan",
+      "source": "https://questing.wiki/wow-forever/quests/2641/"
     },
     {
       "id": 2751,
@@ -547,6 +595,14 @@
       "source": "https://questing.wiki/wow-forever/quests/2932/"
     },
     {
+      "id": 2933,
+      "name": "Venom Bottles",
+      "zone": "Hinterlands → Hillsbrad Foothills",
+      "type": "travel",
+      "note": "Deliver venom bottle to Apothecary Lydon",
+      "source": "https://questing.wiki/wow-forever/quests/2933/"
+    },
+    {
       "id": 2980,
       "name": "The Ogres of Feralas",
       "zone": "Feralas",
@@ -611,6 +667,30 @@
       "source": "https://db.icy-veins.com/wow-forever/quests/3444"
     },
     {
+      "id": 3446,
+      "name": "Into the Depths",
+      "zone": "Sunken Temple",
+      "type": "dungeon",
+      "note": "Find the Altar of Hakkar",
+      "source": "https://questing.wiki/wow-forever/quests/3446/"
+    },
+    {
+      "id": 3447,
+      "name": "Secret of the Circle",
+      "zone": "Sunken Temple",
+      "type": "dungeon",
+      "note": "Solve the statue puzzle",
+      "source": "https://questing.wiki/wow-forever/quests/3447/"
+    },
+    {
+      "id": 3512,
+      "name": "In Eranikus' Own Words",
+      "zone": "Swamp of Sorrows",
+      "type": "travel",
+      "note": "Continue Eranikus quest chain",
+      "source": "https://questing.wiki/wow-forever/quests/3512/"
+    },
+    {
       "id": 3527,
       "name": "The Prophecy of Mosh'aru",
       "zone": "Zul'Farrak",
@@ -619,12 +699,100 @@
       "source": "https://questing.wiki/wow-forever/quests/3527/"
     },
     {
+      "id": 3821,
+      "name": "Dreadmaul Rock",
+      "zone": "Burning Steppes",
+      "type": "field",
+      "note": "Investigate Dreadmaul Rock",
+      "source": "https://questing.wiki/wow-forever/quests/3821/"
+    },
+    {
+      "id": 3906,
+      "name": "Disharmony of Flame",
+      "zone": "Blackrock Depths",
+      "type": "dungeon",
+      "note": "Defeat Overmaster Pyron outside the instance",
+      "source": "https://questing.wiki/wow-forever/quests/3906/"
+    },
+    {
+      "id": 3908,
+      "name": "It's a Secret to Everybody",
+      "zone": "Un'Goro Crater",
+      "type": "travel",
+      "note": "Continue Linken's chain; check current quest objective",
+      "source": "https://questing.wiki/wow-forever/quests/3908/"
+    },
+    {
+      "id": 4081,
+      "name": "KILL ON SIGHT: Dark Iron Dwarves",
+      "zone": "Blackrock Depths",
+      "type": "dungeon",
+      "note": "Kill 15 Guardsmen, 10 Wardens, 5 Footmen; return to Goretooth",
+      "source": "https://questing.wiki/wow-forever/quests/4081/"
+    },
+    {
       "id": 4120,
       "name": "The Strength of Corruption",
       "zone": "Feralas → Felwood",
       "type": "field",
       "note": "Felwood objectives; return to Talo Thornhoof",
       "source": "https://questing.wiki/wow-forever/quests/4120/"
+    },
+    {
+      "id": 4134,
+      "name": "Lost Thunderbrew Recipe",
+      "zone": "Blackrock Depths",
+      "type": "dungeon",
+      "note": "Recover recipe from Hurley Blackbreath",
+      "source": "https://questing.wiki/wow-forever/quests/4134/"
+    },
+    {
+      "id": 4146,
+      "name": "Zapper Fuel",
+      "zone": "Sunken Temple",
+      "type": "dungeon",
+      "note": "Collect 5 Atal'ai Haze; return to Larion in Un'Goro",
+      "source": "https://questing.wiki/wow-forever/quests/4146/"
+    },
+    {
+      "id": 4293,
+      "name": "A Sample of Slime...",
+      "zone": "Felwood",
+      "type": "field",
+      "note": "Collect slime samples and test in Undercity for 5 corrupted samples",
+      "source": "https://questing.wiki/wow-forever/quests/4293/"
+    },
+    {
+      "id": 4294,
+      "name": "... and a Batch of Ooze",
+      "zone": "Un'Goro Crater",
+      "type": "field",
+      "note": "Test collected samples in Undercity for 5 pure samples",
+      "source": "https://questing.wiki/wow-forever/quests/4294/"
+    },
+    {
+      "id": 4324,
+      "name": "Yuka Screwspigot",
+      "zone": "Burning Steppes",
+      "type": "travel",
+      "note": "Speak to Yuka at 66, 22",
+      "source": "https://questing.wiki/wow-forever/quests/4324/"
+    },
+    {
+      "id": 4450,
+      "name": "Ledger from Tanaris",
+      "zone": "Multiple zones → Tanaris",
+      "type": "collection",
+      "note": "Collect required ledger items; return to Krinkle Goodsteel",
+      "source": "https://questing.wiki/wow-forever/quests/4450/"
+    },
+    {
+      "id": 4502,
+      "name": "Volcanic Activity",
+      "zone": "Un'Goro Crater",
+      "type": "field",
+      "note": "Collect 9 Un'Goro Ash; return to Liv Rizzlefix in Ratchet",
+      "source": "https://questing.wiki/wow-forever/quests/4502/"
     },
     {
       "id": 4787,
@@ -673,6 +841,38 @@
       "type": "dungeon",
       "note": "Collect fragments; useful for next dungeon",
       "source": "https://questing.wiki/wow-forever/quests/7068/"
+    },
+    {
+      "id": 7842,
+      "name": "Another Message to the Wildhammer",
+      "zone": "Hinterlands",
+      "type": "field",
+      "note": "Continue Wildhammer quest chain",
+      "source": "https://questing.wiki/wow-forever/quests/7842/"
+    },
+    {
+      "id": 7849,
+      "name": "Separation Anxiety",
+      "zone": "Hinterlands",
+      "type": "field",
+      "note": "Recover Malkhor's remains",
+      "source": "https://kovarel.com/wow-forever/quests/7849-separation-anxiety"
+    },
+    {
+      "id": 8425,
+      "name": "Voodoo Feathers",
+      "zone": "Sunken Temple",
+      "type": "dungeon",
+      "note": "Collect troll feathers for Fallen Hero of the Horde",
+      "source": "https://questing.wiki/wow-forever/quests/8425/"
+    },
+    {
+      "id": 8470,
+      "name": "Deadwood Ritual Totem",
+      "zone": "Felwood",
+      "type": "turnin",
+      "note": "Deliver to Kernda at 65.5, 3.5; Timbermaw Neutral required",
+      "source": "https://questing.wiki/wow-forever/quests/8470/"
     },
     {
       "id": 8551,
