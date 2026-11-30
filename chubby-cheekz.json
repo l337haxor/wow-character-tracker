@@ -2,7 +2,7 @@
   "schema": 10,
   "blizzardId": 7332859,
   "name": "Chubby Cheekz",
-  "level": 55,
+  "level": 56,
   "race": "Troll",
   "raceId": 8,
   "className": "Warrior",
@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1796002966000,
+  "lastLogin": 1796050330000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -314,29 +314,29 @@
   "averageIlvl": 46,
   "gearscore": 519,
   "stats": {
-    "health": 3379,
+    "health": 3461,
     "power": 100,
     "powerType": "Rage",
-    "strength": 185,
-    "agility": 84,
-    "stamina": 220,
+    "strength": 187,
+    "agility": 85,
+    "stamina": 222,
     "intellect": 27,
-    "spirit": 61,
+    "spirit": 62,
     "spellPower": 0,
     "healing": 0,
     "spellCrit": 1,
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 535,
-    "meleeCrit": 10.53,
+    "attackPower": 542,
+    "meleeCrit": 10.38,
     "meleeHaste": 0,
-    "rangedCrit": 4.37,
-    "armor": 4570,
-    "defense": 312,
-    "dodge": 6.09,
-    "parry": 12.41,
-    "block": 12.48
+    "rangedCrit": 4.26,
+    "armor": 4572,
+    "defense": 314,
+    "dodge": 5.98,
+    "parry": 12.29,
+    "block": 12.36
   },
   "talents": [
     {
@@ -359,7 +359,7 @@
         {
           "id": 164,
           "name": "Fury",
-          "points": 10,
+          "points": 11,
           "talents": [
             {
               "id": 105939,
@@ -374,6 +374,13 @@
               "name": "Unbridled Wrath",
               "description": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
               "rank": 5
+            },
+            {
+              "id": 105931,
+              "spellId": 12317,
+              "name": "Enrage",
+              "description": "Gives you a 30% chance to deal 2% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+              "rank": 1
             }
           ]
         },
@@ -556,7 +563,7 @@
       ]
     ]
   },
-  "fetchedAt": 1796009637780,
-  "fromCache": false,
+  "fetchedAt": 1796050341003,
+  "fromCache": true,
   "raceRanks": null
 }
