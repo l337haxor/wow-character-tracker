@@ -2,7 +2,7 @@
   "schema": 10,
   "blizzardId": 7332859,
   "name": "Chubby Cheekz",
-  "level": 54,
+  "level": 55,
   "race": "Troll",
   "raceId": 8,
   "className": "Warrior",
@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1795982975000,
+  "lastLogin": 1796002966000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -218,11 +218,11 @@
       "slot": "TRINKET_1",
       "slotName": "Trinket 1",
       "inventoryType": "TRINKET",
-      "id": 10455,
-      "name": "Chained Essence of Eranikus",
+      "id": 17774,
+      "name": "Mark of the Chosen",
       "quality": "UNCOMMON",
-      "ilvl": 60,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_stone_03.jpg",
+      "ilvl": 48,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_talisman_08.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -311,15 +311,15 @@
       "socketBonus": null
     }
   ],
-  "averageIlvl": 47,
-  "gearscore": 526,
+  "averageIlvl": 46,
+  "gearscore": 519,
   "stats": {
-    "health": 3299,
+    "health": 3379,
     "power": 100,
     "powerType": "Rage",
-    "strength": 182,
-    "agility": 83,
-    "stamina": 218,
+    "strength": 185,
+    "agility": 84,
+    "stamina": 220,
     "intellect": 27,
     "spirit": 61,
     "spellPower": 0,
@@ -328,15 +328,15 @@
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 526,
-    "meleeCrit": 10.62,
+    "attackPower": 535,
+    "meleeCrit": 10.53,
     "meleeHaste": 0,
-    "rangedCrit": 4.54,
-    "armor": 4568,
-    "defense": 308,
-    "dodge": 6.18,
-    "parry": 12.45,
-    "block": 12.52
+    "rangedCrit": 4.37,
+    "armor": 4570,
+    "defense": 312,
+    "dodge": 6.09,
+    "parry": 12.41,
+    "block": 12.48
   },
   "talents": [
     {
@@ -359,7 +359,7 @@
         {
           "id": 164,
           "name": "Fury",
-          "points": 9,
+          "points": 10,
           "talents": [
             {
               "id": 105939,
@@ -372,8 +372,8 @@
               "id": 105937,
               "spellId": 12322,
               "name": "Unbridled Wrath",
-              "description": "Gives you a 48% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
-              "rank": 4
+              "description": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
+              "rank": 5
             }
           ]
         },
@@ -556,7 +556,7 @@
       ]
     ]
   },
-  "fetchedAt": 1795989087611,
+  "fetchedAt": 1796009637780,
   "fromCache": false,
   "raceRanks": null
 }

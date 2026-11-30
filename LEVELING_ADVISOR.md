@@ -3,9 +3,9 @@
 > Automatically generated from the latest published Armory data and manually exported quest history.
 > Quest objectives, exact dungeon suitability and rewards are not independently verified.
 
-**Character:** level 54 Troll Warrior · 865 completed quests · 28 active quests
+**Character:** level 55 Troll Warrior · 865 completed quests · 28 active quests
 
-**Armory fetched:** 2026-11-29 21:51 UTC · **Quest export saved:** 2026-11-29 22:21 UTC
+**Armory fetched:** 2026-11-30 03:33 UTC · **Quest export saved:** 2026-11-29 22:21 UTC
 
 **Weapon:** Fist of the Damned · **Off-hand/shield:** Putridus Wall
 
