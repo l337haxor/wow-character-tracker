@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1796050330000,
+  "lastLogin": 1796099131000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -329,7 +329,7 @@
     "spellPenetration": 0,
     "manaRegen": 0,
     "attackPower": 542,
-    "meleeCrit": 10.38,
+    "meleeCrit": 10.42,
     "meleeHaste": 0,
     "rangedCrit": 4.26,
     "armor": 4572,
@@ -563,7 +563,8 @@
       ]
     ]
   },
-  "fetchedAt": 1796053800344,
+  "fetchedAt": 1796108680320,
   "fromCache": false,
-  "raceRanks": null
+  "raceRanks": null,
+  "ninjaLooter": false
 }
