@@ -2,7 +2,7 @@
   "schema": 10,
   "blizzardId": 7332859,
   "name": "Chubby Cheekz",
-  "level": 56,
+  "level": 57,
   "race": "Troll",
   "raceId": 8,
   "className": "Warrior",
@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1796099131000,
+  "lastLogin": 1796184251000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -234,11 +234,11 @@
       "slot": "TRINKET_2",
       "slotName": "Trinket 2",
       "inventoryType": "TRINKET",
-      "id": 11122,
-      "name": "Carrot on a Stick",
+      "id": 10659,
+      "name": "Shard of the Splithooves",
       "quality": "UNCOMMON",
-      "ilvl": 50,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_54.jpg",
+      "ilvl": 57,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_diamond_02.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -250,11 +250,11 @@
       "slot": "BACK",
       "slotName": "Back",
       "inventoryType": "CLOAK",
-      "id": 279884,
-      "name": "South Seas Shroud",
-      "quality": "UNCOMMON",
-      "ilvl": 42,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_02.jpg",
+      "id": 271810,
+      "name": "Corpsefeeder's Shedding",
+      "quality": "RARE",
+      "ilvl": 43,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_11.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -311,32 +311,32 @@
       "socketBonus": null
     }
   ],
-  "averageIlvl": 46,
-  "gearscore": 519,
+  "averageIlvl": 47,
+  "gearscore": 530,
   "stats": {
-    "health": 3461,
+    "health": 4625,
     "power": 100,
     "powerType": "Rage",
-    "strength": 187,
-    "agility": 85,
-    "stamina": 222,
+    "strength": 193,
+    "agility": 91,
+    "stamina": 228,
     "intellect": 27,
-    "spirit": 62,
+    "spirit": 59,
     "spellPower": 0,
     "healing": 0,
     "spellCrit": 1,
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 542,
-    "meleeCrit": 10.42,
+    "attackPower": 557,
+    "meleeCrit": 10.76,
     "meleeHaste": 0,
-    "rangedCrit": 4.26,
-    "armor": 4572,
-    "defense": 314,
-    "dodge": 5.98,
-    "parry": 12.29,
-    "block": 12.36
+    "rangedCrit": 4.4,
+    "armor": 4587,
+    "defense": 317,
+    "dodge": 6.12,
+    "parry": 12.21,
+    "block": 12.28
   },
   "talents": [
     {
@@ -359,7 +359,7 @@
         {
           "id": 164,
           "name": "Fury",
-          "points": 11,
+          "points": 12,
           "talents": [
             {
               "id": 105939,
@@ -379,8 +379,8 @@
               "id": 105931,
               "spellId": 12317,
               "name": "Enrage",
-              "description": "Gives you a 30% chance to deal 2% increased Physical damage for 12 sec after being the victim of any damaging attack.",
-              "rank": 1
+              "description": "Gives you a 30% chance to deal 4% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+              "rank": 2
             }
           ]
         },
@@ -551,7 +551,7 @@
       ],
       [
         16,
-        15040
+        25948
       ],
       [
         21,
@@ -563,7 +563,7 @@
       ]
     ]
   },
-  "fetchedAt": 1796108680320,
+  "fetchedAt": 1796186683053,
   "fromCache": false,
   "raceRanks": null,
   "ninjaLooter": false
