@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sourceNote": "Community WoW Forever databases; updated 2026-11-30. Quest titles checked against Questing.wiki and Kovarel; notes are summaries, not live-verified. Quest states from local export.",
+  "sourceNote": "Community WoW Forever databases; new December 2 entries mapped using Icy Veins Forever quest records. Quest states from local export; objectives and rewards should be checked in game.",
   "quests": [
     {
       "id": 196,
@@ -387,6 +387,14 @@
       "source": "https://questing.wiki/wow-forever/quests/1123/"
     },
     {
+      "id": 1124,
+      "name": "Wasteland",
+      "zone": "Moonglade → Silithus",
+      "type": "travel",
+      "note": "Deliver Rabine's Letter to Layo Starstrike at 81.9,18.8",
+      "source": "https://db.icy-veins.com/wow-forever/quests/1124"
+    },
+    {
       "id": 1137,
       "name": "News for Fizzle",
       "zone": "Badlands → Thousand Needles",
@@ -603,6 +611,14 @@
       "source": "https://questing.wiki/wow-forever/quests/2933/"
     },
     {
+      "id": 2934,
+      "name": "Undamaged Venom Sac",
+      "zone": "Hinterlands",
+      "type": "field",
+      "note": "Collect the venom sac for Apothecary Lydon",
+      "source": "https://db.icy-veins.com/wow-forever/quests/2934"
+    },
+    {
       "id": 2980,
       "name": "The Ogres of Feralas",
       "zone": "Feralas",
@@ -723,6 +739,22 @@
       "source": "https://questing.wiki/wow-forever/quests/3908/"
     },
     {
+      "id": 3909,
+      "name": "The Videre Elixir",
+      "zone": "Winterspring",
+      "type": "field",
+      "note": "Continue Linken's quest chain",
+      "source": "https://db.icy-veins.com/wow-forever/quests/3909"
+    },
+    {
+      "id": 4063,
+      "name": "The Rise of the Machines",
+      "zone": "Blackrock Depths",
+      "type": "dungeon",
+      "note": "Complete the final stage inside BRD",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4063"
+    },
+    {
       "id": 4081,
       "name": "KILL ON SIGHT: Dark Iron Dwarves",
       "zone": "Blackrock Depths",
@@ -739,12 +771,28 @@
       "source": "https://questing.wiki/wow-forever/quests/4120/"
     },
     {
+      "id": 4123,
+      "name": "The Heart of the Mountain",
+      "zone": "Blackrock Depths",
+      "type": "dungeon",
+      "note": "Retrieve the Heart of the Mountain",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4123"
+    },
+    {
       "id": 4134,
       "name": "Lost Thunderbrew Recipe",
       "zone": "Blackrock Depths",
       "type": "dungeon",
       "note": "Recover recipe from Hurley Blackbreath",
       "source": "https://questing.wiki/wow-forever/quests/4134/"
+    },
+    {
+      "id": 4136,
+      "name": "Ribbly Screwspigot",
+      "zone": "Blackrock Depths",
+      "type": "dungeon",
+      "note": "Complete the Ribbly objective",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4136"
     },
     {
       "id": 4146,
@@ -795,12 +843,100 @@
       "source": "https://questing.wiki/wow-forever/quests/4502/"
     },
     {
+      "id": 4521,
+      "name": "Wild Guardians (Part 1)",
+      "zone": "Winterspring",
+      "type": "field",
+      "note": "Complete the first wild guardians stage",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4521"
+    },
+    {
+      "id": 4642,
+      "name": "Melding of Influences",
+      "zone": "Un'Goro Crater → Undercity",
+      "type": "field",
+      "note": "Release encased ooze near primal ooze and return merged sample to Fuely",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4642"
+    },
+    {
+      "id": 4724,
+      "name": "The Pack Mistress",
+      "zone": "Blackrock Spire",
+      "type": "dungeon",
+      "note": "Kill Halycon",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4724"
+    },
+    {
+      "id": 4729,
+      "name": "Kibler's Exotic Pets",
+      "zone": "Blackrock Spire",
+      "type": "dungeon",
+      "note": "Complete Kibler's pet collection objective",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4729"
+    },
+    {
+      "id": 4768,
+      "name": "The Darkstone Tablet",
+      "zone": "Blackrock Spire",
+      "type": "dungeon",
+      "note": "Recover Darkstone Tablet for Vivian Lagrave",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4768"
+    },
+    {
       "id": 4787,
       "name": "The Ancient Egg",
       "zone": "Hinterlands",
       "type": "elite",
       "note": "Recover the egg from the cave atop Jintha'Alor; return to Yeh'kinya at Steamwheedle Port for the Sunken Temple follow-up",
       "source": "https://db.icy-veins.com/wow-forever/quests/4787"
+    },
+    {
+      "id": 4808,
+      "name": "Felnok Steelspring",
+      "zone": "Winterspring",
+      "type": "travel",
+      "note": "Visit Felnok Steelspring",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4808"
+    },
+    {
+      "id": 4842,
+      "name": "Strange Sources",
+      "zone": "Winterspring",
+      "type": "field",
+      "note": "Investigate the hot springs source",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4842"
+    },
+    {
+      "id": 4862,
+      "name": "En-Ay-Es-Tee-Why",
+      "zone": "Blackrock Spire",
+      "type": "dungeon",
+      "note": "Collect 15 Spire Spider Eggs",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4862"
+    },
+    {
+      "id": 4866,
+      "name": "Mother's Milk",
+      "zone": "Blackrock Spire",
+      "type": "dungeon",
+      "note": "Complete Mother's Milk objective",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4866"
+    },
+    {
+      "id": 4981,
+      "name": "Operative Bijou",
+      "zone": "Blackrock Spire",
+      "type": "dungeon",
+      "note": "Locate Bijou",
+      "source": "https://db.icy-veins.com/wow-forever/quests/4981"
+    },
+    {
+      "id": 5159,
+      "name": "Cleansed Water Returns to Felwood",
+      "zone": "Felwood",
+      "type": "travel",
+      "note": "Return the cleansed water",
+      "source": "https://db.icy-veins.com/wow-forever/quests/5159"
     },
     {
       "id": 6521,
@@ -907,6 +1043,22 @@
       "source": "https://db.icy-veins.com/wow-forever/quests/79242"
     },
     {
+      "id": 91952,
+      "name": "The Source of the Corruption",
+      "zone": "Felwood → Mount Hyjal",
+      "type": "travel",
+      "note": "Meet Ketharas at 73.0,80.4 or 73.3,81.8",
+      "source": "https://db.icy-veins.com/wow-forever/quests/91952"
+    },
+    {
+      "id": 92020,
+      "name": "Hol'anyee's Big Book of Big Lizards",
+      "zone": "Un'Goro Crater → Mount Hyjal",
+      "type": "travel",
+      "note": "Deliver the book to Tiala Whitemane at the summit",
+      "source": "https://db.icy-veins.com/wow-forever/quests/92020"
+    },
+    {
       "id": 93176,
       "name": "My Little Friends",
       "zone": "Swamp of Sorrows",
@@ -929,6 +1081,14 @@
       "type": "dungeon",
       "note": "Collect blood for Kog'thug; part of the Shen'dralas quest chain",
       "source": "https://db.icy-veins.com/wow-forever/quests/93604"
+    },
+    {
+      "id": 93606,
+      "name": "Not on Squealing Terms",
+      "zone": "Shen'dralas",
+      "type": "field",
+      "note": "Bring Quolga a Benevolent Bouquet and Virulent Blood of Agamaggan",
+      "source": "https://db.icy-veins.com/wow-forever/quests/93606"
     },
     {
       "id": 93663,
@@ -1067,6 +1227,14 @@
       "source": "https://www.forever-xp.com/quests/95791/"
     },
     {
+      "id": 95926,
+      "name": "The Dark Crystal",
+      "zone": "The Shaper's Terrace",
+      "type": "dungeon",
+      "note": "Choose Crystal-Infused Cleaver if seeking a one-handed weapon upgrade",
+      "source": "https://db.icy-veins.com/wow-forever/quests/95926"
+    },
+    {
       "id": 96026,
       "name": "Step Two: More Rock",
       "zone": "Riverglades",
@@ -1105,6 +1273,14 @@
       "type": "dungeon",
       "note": "Return head to Mazu'kon in Mulgore",
       "source": "https://db.icy-veins.com/wow-forever/quests/96775"
+    },
+    {
+      "id": 97049,
+      "name": "Essence of Seeping Slimes",
+      "zone": "The Shaper's Terrace",
+      "type": "dungeon",
+      "note": "Choose Reinforced Muck Protectors for plate tanking legs",
+      "source": "https://db.icy-veins.com/wow-forever/quests/97049"
     },
     {
       "id": 97196,
