@@ -566,6 +566,7 @@
   },
   "fetchedAt": 1796495315849,
   "fromCache": true,
+  "verify": true,
   "raceRanks": {
     "cls": "warrior",
     "region": "us",
