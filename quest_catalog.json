@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sourceNote": "Community WoW Forever databases; new December 2 entries mapped using Icy Veins Forever quest records. Quest states from local export; objectives and rewards should be checked in game.",
+  "sourceNote": "Community WoW Forever databases; December 5 active quest mapping verified by Forever quest listings; objective notes are summaries. Quest state from local export.",
   "quests": [
     {
       "id": 196,
@@ -619,6 +619,14 @@
       "source": "https://db.icy-veins.com/wow-forever/quests/2934"
     },
     {
+      "id": 2935,
+      "name": "Consult Master Gadrin",
+      "zone": "Durotar",
+      "type": "travel",
+      "note": "Speak to Master Gadrin in Sen'jin Village",
+      "source": "https://db.icy-veins.com/wow-forever/quests/2935"
+    },
+    {
       "id": 2980,
       "name": "The Ogres of Feralas",
       "zone": "Feralas",
@@ -939,6 +947,54 @@
       "source": "https://db.icy-veins.com/wow-forever/quests/5159"
     },
     {
+      "id": 5212,
+      "name": "The Flesh Does Not Lie",
+      "zone": "Stratholme",
+      "type": "dungeon",
+      "note": "Collect plagued flesh; check inventory before repeating dungeon",
+      "source": "https://db.icy-veins.com/wow-forever/quests/5212"
+    },
+    {
+      "id": 5214,
+      "name": "The Great Ezra Grimm",
+      "zone": "Stratholme Live",
+      "type": "dungeon",
+      "note": "Collect tobacco from Ezra Grimm's area",
+      "source": "https://db.icy-veins.com/wow-forever/quests/5214"
+    },
+    {
+      "id": 5243,
+      "name": "Houses of the Holy",
+      "zone": "Stratholme",
+      "type": "dungeon",
+      "note": "Collect Stratholme holy water",
+      "source": "https://db.icy-veins.com/wow-forever/quests/5243"
+    },
+    {
+      "id": 5251,
+      "name": "The Archivist",
+      "zone": "Stratholme Live",
+      "type": "dungeon",
+      "note": "Kill Archivist Galford and burn the archive",
+      "source": "https://db.icy-veins.com/wow-forever/quests/5251"
+    },
+    {
+      "id": 5281,
+      "name": "The Restless Souls",
+      "zone": "Eastern Plaguelands",
+      "type": "travel",
+      "note": "Speak to Egan to unlock dungeon follow-up",
+      "source": "https://db.icy-veins.com/wow-forever/quests/5281"
+    },
+    {
+      "id": 5529,
+      "name": "Plagued Hatchlings",
+      "zone": "Scholomance",
+      "type": "dungeon",
+      "note": "Kill 20 plagued hatchlings",
+      "source": "https://db.icy-veins.com/wow-forever/quests/5529"
+    },
+    {
       "id": 6521,
       "name": "An Unholy Alliance",
       "zone": "Razorfen Downs entrance",
@@ -1051,6 +1107,14 @@
       "source": "https://db.icy-veins.com/wow-forever/quests/91952"
     },
     {
+      "id": 92011,
+      "name": "Rubble Rummage",
+      "zone": "Mount Hyjal",
+      "type": "field",
+      "note": "Collect wire, scrap metal and calcified excrement at old Horde base",
+      "source": "https://db.icy-veins.com/wow-forever/quests/92011"
+    },
+    {
       "id": 92020,
       "name": "Hol'anyee's Big Book of Big Lizards",
       "zone": "Un'Goro Crater → Mount Hyjal",
@@ -1059,12 +1123,36 @@
       "source": "https://db.icy-veins.com/wow-forever/quests/92020"
     },
     {
+      "id": 92101,
+      "name": "Lifted by Legacy",
+      "zone": "Mount Hyjal",
+      "type": "field",
+      "note": "Check current objective in game",
+      "source": "https://db.icy-veins.com/wow-forever/quests/92101"
+    },
+    {
+      "id": 92612,
+      "name": "Aid from Moonglade",
+      "zone": "Mount Hyjal → Moonglade",
+      "type": "travel",
+      "note": "Speak to Dendrite Starblaze in Nighthaven",
+      "source": "https://db.icy-veins.com/wow-forever/quests/92612"
+    },
+    {
       "id": 93176,
       "name": "My Little Friends",
       "zone": "Swamp of Sorrows",
       "type": "unknown",
       "note": "Quest source names Amaryllis Webb but lacks reliable objective details; check the in-game log",
       "source": "https://questing.wiki/wow-forever/quests/93176/"
+    },
+    {
+      "id": 93197,
+      "name": "Mending Communications",
+      "zone": "Mount Hyjal",
+      "type": "field",
+      "note": "Begin mail delivery chain",
+      "source": "https://db.icy-veins.com/wow-forever/quests/93197"
     },
     {
       "id": 93464,
@@ -1097,6 +1185,14 @@
       "type": "field",
       "note": "Recover Courier's Shipment along the road near Stonard and deliver to Magtoor at Harborage",
       "source": "https://db.icy-veins.com/wow-forever/quests/93663"
+    },
+    {
+      "id": 94504,
+      "name": "Barkskin Beginnings",
+      "zone": "Mount Hyjal",
+      "type": "reputation",
+      "note": "Reach Neutral with Barkskin Burrow",
+      "source": "https://db.icy-veins.com/wow-forever/quests/94504"
     },
     {
       "id": 94930,
@@ -1235,6 +1331,14 @@
       "source": "https://db.icy-veins.com/wow-forever/quests/95926"
     },
     {
+      "id": 96025,
+      "name": "As the Crow Flies",
+      "zone": "Mount Hyjal",
+      "type": "travel",
+      "note": "Meet Elaena's friend at the summit",
+      "source": "https://db.icy-veins.com/wow-forever/quests/96025"
+    },
+    {
       "id": 96026,
       "name": "Step Two: More Rock",
       "zone": "Riverglades",
@@ -1249,6 +1353,14 @@
       "type": "travel",
       "note": "Deliver the tablet etchings to Master Gadrin in Sen'jin Village; includes a weapon-choice reward",
       "source": "https://forever-xp.com/quests/96078/"
+    },
+    {
+      "id": 96088,
+      "name": "In Demand - Titan Relics",
+      "zone": "Multiple dungeons",
+      "type": "dungeon",
+      "note": "Collect Ysera's Tear in Sunken Temple, Mark of Xavius in Blackmaw Hold, Freya's Sigil in Shaper's Terrace; return to Pix Xizzix",
+      "source": "https://db.icy-veins.com/wow-forever/quests/96088"
     },
     {
       "id": 96222,
@@ -1275,6 +1387,14 @@
       "source": "https://db.icy-veins.com/wow-forever/quests/96775"
     },
     {
+      "id": 96991,
+      "name": "Trail Assist",
+      "zone": "Mount Hyjal",
+      "type": "travel",
+      "note": "Deliver Galvinquam's gear to Marn Euhorn",
+      "source": "https://db.icy-veins.com/wow-forever/quests/96991"
+    },
+    {
       "id": 97049,
       "name": "Essence of Seeping Slimes",
       "zone": "The Shaper's Terrace",
@@ -1289,6 +1409,22 @@
       "type": "dungeon",
       "note": "Recover the Coldbringer's Eye in RFD",
       "source": "https://www.forever-xp.com/quests/97196/"
+    },
+    {
+      "id": 97197,
+      "name": "Fragment of the Firelands",
+      "zone": "Blackrock Depths",
+      "type": "dungeon",
+      "note": "Recover fragment and return to Alaana Stormwalker in Mulgore",
+      "source": "https://db.icy-veins.com/wow-forever/quests/97197"
+    },
+    {
+      "id": 97198,
+      "name": "Blackmaw Magic",
+      "zone": "Blackmaw Hold",
+      "type": "dungeon",
+      "note": "Collect Blackmaw Ritual Totem from Elder Shaman Bloodmane; turn in to Muln Earthfury in Mulgore",
+      "source": "https://db.icy-veins.com/wow-forever/quests/97198"
     },
     {
       "id": 97386,
