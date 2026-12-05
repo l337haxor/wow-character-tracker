@@ -3,11 +3,11 @@
 > Automatically generated from the latest published Armory data and manually exported quest history.
 > Quest objectives, exact dungeon suitability and rewards are not independently verified.
 
-**Character:** level 57 Troll Warrior · 1059 completed quests · 32 active quests
+**Character:** level 60 Troll Warrior · 1059 completed quests · 32 active quests
 
-**Armory fetched:** 2026-12-02 04:44 UTC · **Quest export saved:** 2026-12-05 18:20 UTC
+**Armory fetched:** 2026-12-05 18:28 UTC · **Quest export saved:** 2026-12-05 18:20 UTC
 
-**Weapon:** Fist of the Damned · **Off-hand/shield:** Putridus Wall
+**Weapon:** Scarlet Malice · **Off-hand/shield:** Bloodfur Bulwark
 
 ## Suggested next areas
 

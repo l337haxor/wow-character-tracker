@@ -18,6 +18,7 @@ Require matching name, region and server, an integer level from 1 through 60,
 nonempty race and className, items and talents arrays, and nonempty stats object.
 Empty item and talent arrays are valid. Validate populated items (positive integer
 id and unique nonempty slot), talent specs/trees/ranks and finite numeric stats.
+The Armory may return null for the optional stats.schoolPower field.
 Timestamps may be absent/null, nonnegative Unix milliseconds or timezone-qualified
 ISO 8601 strings. fromCache must be boolean if present.
 Keep all original response fields. Validate before atomically replacing a snapshot.

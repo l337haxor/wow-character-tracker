@@ -2,7 +2,7 @@
   "schema": 10,
   "blizzardId": 7332859,
   "name": "Chubby Cheekz",
-  "level": 57,
+  "level": 60,
   "race": "Troll",
   "raceId": 8,
   "className": "Warrior",
@@ -12,27 +12,25 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1796184251000,
+  "lastLogin": 1796452460000,
   "region": "us",
   "server": "normal",
   "serverName": null,
   "serverType": "normal",
-  "avatar": "https://render.worldofwarcraft.com/forever-us/character/251/7332859-avatar.jpg",
-  "render": "https://render.worldofwarcraft.com/forever-us/character/251/7332859-main-raw.png",
+  "avatar": "https://render.worldofwarcraft.com/forever-us/character/6929/251/7332859-avatar.jpg",
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6929/251/7332859-main-raw.png",
   "items": [
     {
       "slot": "HEAD",
       "slotName": "Head",
       "inventoryType": "HEAD",
-      "id": 275006,
-      "name": "Krol'dok Warplate Helmet",
+      "id": 20521,
+      "name": "Fury Visor",
       "quality": "RARE",
-      "ilvl": 46,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_20.jpg",
-      "setName": "Krol'dok Battlegear",
-      "setPieces": [
-        275006
-      ],
+      "ilvl": 52,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_01.jpg",
+      "setName": null,
+      "setPieces": [],
       "enchant": null,
       "enchantId": null,
       "gems": [],
@@ -42,11 +40,11 @@
       "slot": "NECK",
       "slotName": "Neck",
       "inventoryType": "NECK",
-      "id": 274385,
-      "name": "Abomination Chain",
-      "quality": "RARE",
-      "ilvl": 42,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_18.jpg",
+      "id": 12026,
+      "name": "Quicksilver Pendant of the Champion",
+      "quality": "UNCOMMON",
+      "ilvl": 59,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_necklace_11.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -58,11 +56,11 @@
       "slot": "SHOULDER",
       "slotName": "Shoulders",
       "inventoryType": "SHOULDER",
-      "id": 17779,
-      "name": "Hulkstone Pauldrons",
-      "quality": "UNCOMMON",
-      "ilvl": 49,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_23.jpg",
+      "id": 20517,
+      "name": "Razorsteel Shoulders",
+      "quality": "RARE",
+      "ilvl": 52,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_16.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -74,11 +72,11 @@
       "slot": "SHIRT",
       "slotName": "Shirt",
       "inventoryType": "BODY",
-      "id": 6125,
-      "name": "Brawler's Harness",
+      "id": 221316,
+      "name": "Premo's Poise-Demanding Uniform",
       "quality": "COMMON",
-      "ilvl": 1,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_04.jpg",
+      "ilvl": 55,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shirt_black_01.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -106,11 +104,11 @@
       "slot": "WAIST",
       "slotName": "Waist",
       "inventoryType": "WAIST",
-      "id": 13145,
-      "name": "Enormous Ogre Belt",
-      "quality": "RARE",
-      "ilvl": 40,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_27.jpg",
+      "id": 12115,
+      "name": "Stalwart Clutch",
+      "quality": "UNCOMMON",
+      "ilvl": 56,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_34.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -138,11 +136,11 @@
       "slot": "FEET",
       "slotName": "Feet",
       "inventoryType": "FEET",
-      "id": 9387,
-      "name": "Revelosh's Boots of the Champion",
+      "id": 13381,
+      "name": "Master Cannoneer Boots",
       "quality": "RARE",
-      "ilvl": 42,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_plate_06.jpg",
+      "ilvl": 61,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_plate_09.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -154,11 +152,11 @@
       "slot": "WRIST",
       "slotName": "Wrist",
       "inventoryType": "WRIST",
-      "id": 14853,
-      "name": "Sunscale Wristguards",
-      "quality": "UNCOMMON",
-      "ilvl": 48,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_09.jpg",
+      "id": 13400,
+      "name": "Vambraces of the Sadist",
+      "quality": "RARE",
+      "ilvl": 60,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_17.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -186,11 +184,11 @@
       "slot": "FINGER_1",
       "slotName": "Ring 1",
       "inventoryType": "FINGER",
-      "id": 10710,
-      "name": "Dragonclaw Ring",
-      "quality": "UNCOMMON",
-      "ilvl": 39,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_04.jpg",
+      "id": 11669,
+      "name": "Naglering",
+      "quality": "RARE",
+      "ilvl": 59,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_05.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -218,6 +216,22 @@
       "slot": "TRINKET_1",
       "slotName": "Trinket 1",
       "inventoryType": "TRINKET",
+      "id": 269741,
+      "name": "Scented Runewood Brooch",
+      "quality": "UNCOMMON",
+      "ilvl": 58,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_carved wildhammer gryphon figurine.jpg",
+      "setName": null,
+      "setPieces": [],
+      "enchant": null,
+      "enchantId": null,
+      "gems": [],
+      "socketBonus": null
+    },
+    {
+      "slot": "TRINKET_2",
+      "slotName": "Trinket 2",
+      "inventoryType": "TRINKET",
       "id": 17774,
       "name": "Mark of the Chosen",
       "quality": "UNCOMMON",
@@ -231,30 +245,14 @@
       "socketBonus": null
     },
     {
-      "slot": "TRINKET_2",
-      "slotName": "Trinket 2",
-      "inventoryType": "TRINKET",
-      "id": 10659,
-      "name": "Shard of the Splithooves",
-      "quality": "UNCOMMON",
-      "ilvl": 57,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_diamond_02.jpg",
-      "setName": null,
-      "setPieces": [],
-      "enchant": null,
-      "enchantId": null,
-      "gems": [],
-      "socketBonus": null
-    },
-    {
       "slot": "BACK",
       "slotName": "Back",
       "inventoryType": "CLOAK",
-      "id": 271810,
-      "name": "Corpsefeeder's Shedding",
-      "quality": "RARE",
-      "ilvl": 43,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_11.jpg",
+      "id": 275833,
+      "name": "Bristlecone Cloak",
+      "quality": "UNCOMMON",
+      "ilvl": 57,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_03.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -266,10 +264,10 @@
       "slot": "MAIN_HAND",
       "slotName": "Main Hand",
       "inventoryType": "WEAPON",
-      "id": 10804,
-      "name": "Fist of the Damned",
+      "id": 276398,
+      "name": "Scarlet Malice",
       "quality": "RARE",
-      "ilvl": 54,
+      "ilvl": 60,
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_hammer_11.jpg",
       "setName": null,
       "setPieces": [],
@@ -282,10 +280,10 @@
       "slot": "OFF_HAND",
       "slotName": "Off Hand",
       "inventoryType": "SHIELD",
-      "id": 275864,
-      "name": "Putridus Wall",
+      "id": 280063,
+      "name": "Bloodfur Bulwark",
       "quality": "RARE",
-      "ilvl": 50,
+      "ilvl": 60,
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shield_13.jpg",
       "setName": null,
       "setPieces": [],
@@ -311,32 +309,35 @@
       "socketBonus": null
     }
   ],
-  "averageIlvl": 47,
-  "gearscore": 530,
+  "averageIlvl": 54,
+  "gearscore": 619,
   "stats": {
-    "health": 4625,
+    "health": 5084,
     "power": 100,
     "powerType": "Rage",
-    "strength": 193,
+    "strength": 203,
     "agility": 91,
-    "stamina": 228,
-    "intellect": 27,
-    "spirit": 59,
+    "stamina": 245,
+    "intellect": 26,
+    "spirit": 64,
     "spellPower": 0,
+    "schoolPower": null,
     "healing": 0,
-    "spellCrit": 1,
+    "spellCrit": 3,
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 557,
-    "meleeCrit": 10.76,
+    "attackPower": 596,
+    "rangedAttackPower": 252,
+    "meleeCrit": 12.55,
     "meleeHaste": 0,
-    "rangedCrit": 4.4,
-    "armor": 4587,
-    "defense": 317,
-    "dodge": 6.12,
-    "parry": 12.21,
-    "block": 12.28
+    "rangedCrit": 6.59,
+    "rangedHaste": 0,
+    "armor": 5463,
+    "defense": 336,
+    "dodge": 5.99,
+    "parry": 12.37,
+    "block": 14.44
   },
   "talents": [
     {
@@ -359,7 +360,7 @@
         {
           "id": 164,
           "name": "Fury",
-          "points": 12,
+          "points": 15,
           "talents": [
             {
               "id": 105939,
@@ -379,8 +380,8 @@
               "id": 105931,
               "spellId": 12317,
               "name": "Enrage",
-              "description": "Gives you a 30% chance to deal 4% increased Physical damage for 12 sec after being the victim of any damaging attack.",
-              "rank": 2
+              "description": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+              "rank": 5
             }
           ]
         },
@@ -515,15 +516,15 @@
     "items": [
       [
         1,
-        740966
+        32908
       ],
       [
         3,
-        29955
+        32052
       ],
       [
         4,
-        9182
+        747018
       ],
       [
         5,
@@ -531,7 +532,7 @@
       ],
       [
         6,
-        28356
+        9067
       ],
       [
         7,
@@ -539,11 +540,11 @@
       ],
       [
         8,
-        14883
+        17739
       ],
       [
         9,
-        22593
+        24110
       ],
       [
         10,
@@ -551,20 +552,27 @@
       ],
       [
         16,
-        25948
+        26118
       ],
       [
         21,
-        19892
+        15726
       ],
       [
         14,
-        739863
+        739864
       ]
     ]
   },
-  "fetchedAt": 1796186683053,
-  "fromCache": false,
-  "raceRanks": null,
+  "fetchedAt": 1796495315849,
+  "fromCache": true,
+  "raceRanks": {
+    "cls": "warrior",
+    "region": "us",
+    "ruleset": "normal",
+    "at": 1796485242406,
+    "server": 101,
+    "world": 101
+  },
   "ninjaLooter": false
 }

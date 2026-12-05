@@ -153,6 +153,8 @@ def validate(data, c):
     if not isinstance(stats, dict) or not stats or not any(type(v) in (int, float) for v in stats.values()):
         raise ValueError("stats must contain numeric attributes")
     for key, value in stats.items():
+        if key == "schoolPower" and value is None:
+            continue
         if type(value) in (int, float) and not math.isfinite(value):
             raise ValueError("Nonfinite stat: " + key)
         if value is None or isinstance(value, (dict, list, bool)):

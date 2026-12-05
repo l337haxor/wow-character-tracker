@@ -45,6 +45,24 @@ class UpdaterTests(unittest.TestCase):
         self.assertEqual(self.run_update(data), 0)
         self.assertEqual(self.saved()["stats"]["health"], 839)
 
+    def test_newer_cached_snapshot_with_null_school_power_publishes(self):
+        self.assertEqual(self.run_update(), 0)
+        data = dict(BASE, level=24, fetchedAt=BASE["fetchedAt"] + 1000,
+                    stats=dict(BASE["stats"], schoolPower=None))
+        self.assertEqual(self.run_update(data), 0)
+        self.assertEqual(self.saved(), data)
+        entry = self.saved("update-status.json")["otheos.json"]
+        self.assertTrue(entry["source_from_cache"])
+        self.assertEqual(entry["source_fetched_at"], data["fetchedAt"])
+
+    def test_invalid_stat_preserves_snapshot(self):
+        self.assertEqual(self.run_update(), 0)
+        for stats in (dict(BASE["stats"], armor=None), dict(BASE["stats"], schoolPower={})):
+            with self.subTest(stats=stats):
+                data = dict(BASE, fetchedAt=BASE["fetchedAt"] + 1000, stats=stats)
+                self.assertEqual(self.run_update(data), 1)
+                self.assertEqual(self.saved(), BASE)
+
     def test_unchanged_cached_does_not_rewrite(self):
         self.run_update()
         self.run_update()  # record transition from changed to unchanged
@@ -128,7 +146,9 @@ class UpdaterTests(unittest.TestCase):
 
     def test_timestamp_regression_preserves_data(self):
         self.run_update()
-        self.assertEqual(self.run_update(dict(BASE, fetchedAt=BASE["fetchedAt"] - 1, level=24)), 1)
+        data = dict(BASE, fetchedAt=BASE["fetchedAt"] - 25, level=24,
+                    stats=dict(BASE["stats"], schoolPower=None))
+        self.assertEqual(self.run_update(data), 1)
         self.assertEqual(self.saved(), BASE)
 
     def test_multiple_characters_failure_isolated(self):
