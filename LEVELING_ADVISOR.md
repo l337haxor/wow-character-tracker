@@ -3,30 +3,40 @@
 > Automatically generated from the latest published Armory data and manually exported quest history.
 > Quest objectives, exact dungeon suitability and rewards are not independently verified.
 
-**Character:** level 57 Troll Warrior · 972 completed quests · 31 active quests
+**Character:** level 57 Troll Warrior · 1069 completed quests · 32 active quests
 
-**Armory fetched:** 2026-12-02 04:44 UTC · **Quest export saved:** 2026-12-03 03:00 UTC
+**Armory fetched:** 2026-12-02 04:44 UTC · **Quest export saved:** 2026-12-05 03:59 UTC
 
 **Weapon:** Fist of the Damned · **Off-hand/shield:** Putridus Wall
 
 ## Suggested next areas
 
-- **Blackrock Depths:** 6 active quest(s); dungeon quests; confirm group suitability.
+- **Unknown:** 16 active quest(s); combine nearby objectives.
 - **Blackrock Spire:** 6 active quest(s); dungeon quests; confirm group suitability.
-- **Winterspring:** 4 active quest(s); combine nearby objectives.
-- **Felwood:** 3 active quest(s); combine nearby objectives.
-- **Hinterlands:** 2 active quest(s); combine nearby objectives.
+- **Felwood:** 2 active quest(s); combine nearby objectives.
+- **The Shaper's Terrace:** 2 active quest(s); dungeon quests; confirm group suitability.
+- **Winterspring:** 2 active quest(s); combine nearby objectives.
 
 ## Active quests grouped by area
 
-### Blackrock Depths (6)
+### Unknown (16)
 
-- **[Disharmony of Flame](https://questing.wiki/wow-forever/quests/3906/)** (#3906): Defeat Overmaster Pyron outside the instance
-- **[The Rise of the Machines](https://db.icy-veins.com/wow-forever/quests/4063)** (#4063): Complete the final stage inside BRD
-- **[KILL ON SIGHT: Dark Iron Dwarves](https://questing.wiki/wow-forever/quests/4081/)** (#4081): Kill 15 Guardsmen, 10 Wardens, 5 Footmen; return to Goretooth
-- **[The Heart of the Mountain](https://db.icy-veins.com/wow-forever/quests/4123)** (#4123): Retrieve the Heart of the Mountain
-- **[Lost Thunderbrew Recipe](https://questing.wiki/wow-forever/quests/4134/)** (#4134): Recover recipe from Hurley Blackbreath
-- **[Ribbly Screwspigot](https://db.icy-veins.com/wow-forever/quests/4136)** (#4136): Complete the Ribbly objective
+- **Unmapped quest** (#2935): Requires manual lookup
+- **Unmapped quest** (#5212): Requires manual lookup
+- **Unmapped quest** (#5214): Requires manual lookup
+- **Unmapped quest** (#5243): Requires manual lookup
+- **Unmapped quest** (#5251): Requires manual lookup
+- **Unmapped quest** (#5281): Requires manual lookup
+- **Unmapped quest** (#5529): Requires manual lookup
+- **Unmapped quest** (#92011): Requires manual lookup
+- **Unmapped quest** (#92101): Requires manual lookup
+- **Unmapped quest** (#92446): Requires manual lookup
+- **Unmapped quest** (#92612): Requires manual lookup
+- **Unmapped quest** (#93197): Requires manual lookup
+- **Unmapped quest** (#94504): Requires manual lookup
+- **Unmapped quest** (#96025): Requires manual lookup
+- **Unmapped quest** (#96991): Requires manual lookup
+- **Unmapped quest** (#97197): Requires manual lookup
 
 ### Blackrock Spire (6)
 
@@ -37,38 +47,24 @@
 - **[Mother's Milk](https://db.icy-veins.com/wow-forever/quests/4866)** (#4866): Complete Mother's Milk objective
 - **[Operative Bijou](https://db.icy-veins.com/wow-forever/quests/4981)** (#4981): Locate Bijou
 
-### Winterspring (4)
-
-- **[The Videre Elixir](https://db.icy-veins.com/wow-forever/quests/3909)** (#3909): Continue Linken's quest chain
-- **[Wild Guardians (Part 1)](https://db.icy-veins.com/wow-forever/quests/4521)** (#4521): Complete the first wild guardians stage
-- **[Felnok Steelspring](https://db.icy-veins.com/wow-forever/quests/4808)** (#4808): Visit Felnok Steelspring
-- **[Strange Sources](https://db.icy-veins.com/wow-forever/quests/4842)** (#4842): Investigate the hot springs source
-
-### Felwood (3)
+### Felwood (2)
 
 - **[The Strength of Corruption](https://questing.wiki/wow-forever/quests/4120/)** (#4120): Felwood objectives; return to Talo Thornhoof
 - **[Cleansed Water Returns to Felwood](https://db.icy-veins.com/wow-forever/quests/5159)** (#5159): Return the cleansed water
-- **[Deadwood Ritual Totem](https://questing.wiki/wow-forever/quests/8470/)** (#8470): Deliver to Kernda at 65.5, 3.5; Timbermaw Neutral required
-
-### Hinterlands (2)
-
-- **[Sprinkle's Secret Ingredient](https://questing.wiki/wow-forever/quests/2641/)** (#2641): Collect Violet Tragan; return to Sprinkle in Gadgetzan
-- **[Undamaged Venom Sac](https://db.icy-veins.com/wow-forever/quests/2934)** (#2934): Collect the venom sac for Apothecary Lydon
-
-### Mount Hyjal (2)
-
-- **[The Source of the Corruption](https://db.icy-veins.com/wow-forever/quests/91952)** (#91952): Meet Ketharas at 73.0,80.4 or 73.3,81.8
-- **[Hol'anyee's Big Book of Big Lizards](https://db.icy-veins.com/wow-forever/quests/92020)** (#92020): Deliver the book to Tiala Whitemane at the summit
-
-### Sunken Temple (2)
-
-- **[Zapper Fuel](https://questing.wiki/wow-forever/quests/4146/)** (#4146): Collect 5 Atal'ai Haze; return to Larion in Un'Goro
-- **[Voodoo Feathers](https://questing.wiki/wow-forever/quests/8425/)** (#8425): Collect troll feathers for Fallen Hero of the Horde
 
 ### The Shaper's Terrace (2)
 
 - **[The Dark Crystal](https://db.icy-veins.com/wow-forever/quests/95926)** (#95926): Choose Crystal-Infused Cleaver if seeking a one-handed weapon upgrade
 - **[Essence of Seeping Slimes](https://db.icy-veins.com/wow-forever/quests/97049)** (#97049): Choose Reinforced Muck Protectors for plate tanking legs
+
+### Winterspring (2)
+
+- **[Wild Guardians (Part 1)](https://db.icy-veins.com/wow-forever/quests/4521)** (#4521): Complete the first wild guardians stage
+- **[Strange Sources](https://db.icy-veins.com/wow-forever/quests/4842)** (#4842): Investigate the hot springs source
+
+### Blackrock Depths (1)
+
+- **[The Rise of the Machines](https://db.icy-veins.com/wow-forever/quests/4063)** (#4063): Complete the final stage inside BRD
 
 ### Shen'dralas (1)
 
@@ -77,10 +73,6 @@
 ### Silithus (1)
 
 - **[Wasteland](https://db.icy-veins.com/wow-forever/quests/1124)** (#1124): Deliver Rabine's Letter to Layo Starstrike at 81.9,18.8
-
-### Tanaris (1)
-
-- **[Ledger from Tanaris](https://questing.wiki/wow-forever/quests/4450/)** (#4450): Collect required ledger items; return to Krinkle Goodsteel
 
 ### Undercity (1)
 
@@ -92,4 +84,4 @@
 - Active quests may already have completed objectives awaiting turn-in; this export has no objective counters.
 - Catalog names, zones and notes are community-derived and must be checked in game.
 - This generator cannot discover new unaccepted quests or independently validate dungeon levels and rewards.
-- Unmapped active quest IDs: none.
+- Unmapped active quest IDs: 2935, 5212, 5214, 5243, 5251, 5281, 5529, 92011, 92101, 92446, 92612, 93197, 94504, 96025, 96991, 97197.
