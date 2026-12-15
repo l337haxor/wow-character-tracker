@@ -5,9 +5,9 @@
 
 **Character:** level 60 Troll Warrior · 1059 completed quests · 32 active quests
 
-**Armory fetched:** 2026-12-05 18:28 UTC · **Quest export saved:** 2026-12-05 18:20 UTC
+**Armory fetched:** 2026-12-14 22:24 UTC · **Quest export saved:** 2026-12-05 18:20 UTC
 
-**Weapon:** Scarlet Malice · **Off-hand/shield:** Bloodfur Bulwark
+**Weapon:** Greatflank Flayer · **Off-hand/shield:** Bloodfur Bulwark
 
 ## Suggested next areas
 

@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1796452460000,
+  "lastLogin": 1797223652000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -40,11 +40,11 @@
       "slot": "NECK",
       "slotName": "Neck",
       "inventoryType": "NECK",
-      "id": 12026,
-      "name": "Quicksilver Pendant of the Champion",
-      "quality": "UNCOMMON",
-      "ilvl": 59,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_necklace_11.jpg",
+      "id": 275736,
+      "name": "Horn of Ve'han",
+      "quality": "RARE",
+      "ilvl": 61,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_horn_03.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -88,15 +88,15 @@
       "slot": "CHEST",
       "slotName": "Chest",
       "inventoryType": "CHEST",
-      "id": 274428,
-      "name": "Dark Golem Breastplate",
+      "id": 15413,
+      "name": "Ornate Adamantium Breastplate",
       "quality": "RARE",
-      "ilvl": 44,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_plate10.jpg",
+      "ilvl": 63,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_plate09.jpg",
       "setName": null,
       "setPieces": [],
-      "enchant": null,
-      "enchantId": null,
+      "enchant": "Stamina +8",
+      "enchantId": 908,
       "gems": [],
       "socketBonus": null
     },
@@ -104,13 +104,16 @@
       "slot": "WAIST",
       "slotName": "Waist",
       "inventoryType": "WAIST",
-      "id": 12115,
-      "name": "Stalwart Clutch",
-      "quality": "UNCOMMON",
-      "ilvl": 56,
+      "id": 16736,
+      "name": "Belt of Valor",
+      "quality": "RARE",
+      "ilvl": 58,
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_34.jpg",
-      "setName": null,
-      "setPieces": [],
+      "setName": "Battlegear of Valor",
+      "setPieces": [
+        16736,
+        16737
+      ],
       "enchant": null,
       "enchantId": null,
       "gems": [],
@@ -120,11 +123,11 @@
       "slot": "LEGS",
       "slotName": "Legs",
       "inventoryType": "LEGS",
-      "id": 21316,
-      "name": "Leggings of the Ursa",
-      "quality": "UNCOMMON",
-      "ilvl": 55,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_mail_10.jpg",
+      "id": 279902,
+      "name": "Reinforced Muck Protectors",
+      "quality": "RARE",
+      "ilvl": 62,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_04.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -143,8 +146,8 @@
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_plate_09.jpg",
       "setName": null,
       "setPieces": [],
-      "enchant": null,
-      "enchantId": null,
+      "enchant": "Stamina +7",
+      "enchantId": 929,
       "gems": [],
       "socketBonus": null
     },
@@ -152,15 +155,15 @@
       "slot": "WRIST",
       "slotName": "Wrist",
       "inventoryType": "WRIST",
-      "id": 13400,
-      "name": "Vambraces of the Sadist",
+      "id": 12936,
+      "name": "Battleborn Armbraces",
       "quality": "RARE",
-      "ilvl": 60,
+      "ilvl": 63,
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_17.jpg",
       "setName": null,
       "setPieces": [],
-      "enchant": null,
-      "enchantId": null,
+      "enchant": "Strength +5",
+      "enchantId": 856,
       "gems": [],
       "socketBonus": null
     },
@@ -168,15 +171,18 @@
       "slot": "HANDS",
       "slotName": "Hands",
       "inventoryType": "HAND",
-      "id": 9640,
-      "name": "Vice Grips of the Beast",
+      "id": 16737,
+      "name": "Gauntlets of Valor",
       "quality": "RARE",
-      "ilvl": 50,
+      "ilvl": 59,
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_26.jpg",
-      "setName": null,
-      "setPieces": [],
-      "enchant": null,
-      "enchantId": null,
+      "setName": "Battlegear of Valor",
+      "setPieces": [
+        16736,
+        16737
+      ],
+      "enchant": "Strength +7",
+      "enchantId": 927,
       "gems": [],
       "socketBonus": null
     },
@@ -184,11 +190,11 @@
       "slot": "FINGER_1",
       "slotName": "Ring 1",
       "inventoryType": "FINGER",
-      "id": 11669,
-      "name": "Naglering",
+      "id": 272408,
+      "name": "Cutthroat's Signet",
       "quality": "RARE",
-      "ilvl": 59,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_05.jpg",
+      "ilvl": 65,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_01.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -200,11 +206,11 @@
       "slot": "FINGER_2",
       "slotName": "Ring 2",
       "inventoryType": "FINGER",
-      "id": 275045,
-      "name": "Ogre Horn Ring",
+      "id": 17713,
+      "name": "Blackstone Ring",
       "quality": "RARE",
-      "ilvl": 45,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bone_05.jpg",
+      "ilvl": 54,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_17.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -216,11 +222,11 @@
       "slot": "TRINKET_1",
       "slotName": "Trinket 1",
       "inventoryType": "TRINKET",
-      "id": 269741,
-      "name": "Scented Runewood Brooch",
-      "quality": "UNCOMMON",
-      "ilvl": 58,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_carved wildhammer gryphon figurine.jpg",
+      "id": 13966,
+      "name": "Mark of Tyranny",
+      "quality": "RARE",
+      "ilvl": 63,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_talisman_09.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -248,11 +254,11 @@
       "slot": "BACK",
       "slotName": "Back",
       "inventoryType": "CLOAK",
-      "id": 275833,
-      "name": "Bristlecone Cloak",
-      "quality": "UNCOMMON",
-      "ilvl": 57,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_03.jpg",
+      "id": 278550,
+      "name": "Regent's Veil",
+      "quality": "EPIC",
+      "ilvl": 65,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_plate_raidpaladinhyjalc60_d_01.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -264,15 +270,15 @@
       "slot": "MAIN_HAND",
       "slotName": "Main Hand",
       "inventoryType": "WEAPON",
-      "id": 276398,
-      "name": "Scarlet Malice",
+      "id": 281587,
+      "name": "Greatflank Flayer",
       "quality": "RARE",
       "ilvl": 60,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_hammer_11.jpg",
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_sword_36.jpg",
       "setName": null,
       "setPieces": [],
-      "enchant": null,
-      "enchantId": null,
+      "enchant": "Crusader",
+      "enchantId": 1900,
       "gems": [],
       "socketBonus": null
     },
@@ -287,20 +293,36 @@
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shield_13.jpg",
       "setName": null,
       "setPieces": [],
-      "enchant": null,
-      "enchantId": null,
+      "enchant": "Stamina +9",
+      "enchantId": 1886,
       "gems": [],
       "socketBonus": null
     },
     {
       "slot": "RANGED",
       "slotName": "Ranged",
-      "inventoryType": "THROWN",
-      "id": 287074,
-      "name": "Lard's Lunch Slicer",
-      "quality": "UNCOMMON",
-      "ilvl": 49,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_weapon_shortblade_14.jpg",
+      "inventoryType": "RANGED",
+      "id": 18323,
+      "name": "Satyr's Bow",
+      "quality": "RARE",
+      "ilvl": 58,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_weapon_bow_03.jpg",
+      "setName": null,
+      "setPieces": [],
+      "enchant": null,
+      "enchantId": null,
+      "gems": [],
+      "socketBonus": null
+    },
+    {
+      "slot": "AMMO",
+      "slotName": "Ammo",
+      "inventoryType": "AMMO",
+      "id": 2515,
+      "name": "Sharp Arrow",
+      "quality": "COMMON",
+      "ilvl": 15,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_ammo_arrow_02.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": null,
@@ -309,35 +331,35 @@
       "socketBonus": null
     }
   ],
-  "averageIlvl": 54,
-  "gearscore": 619,
+  "averageIlvl": 59,
+  "gearscore": 729,
   "stats": {
-    "health": 5084,
+    "health": 5864,
     "power": 100,
     "powerType": "Rage",
-    "strength": 203,
-    "agility": 91,
-    "stamina": 245,
+    "strength": 241,
+    "agility": 106,
+    "stamina": 297,
     "intellect": 26,
-    "spirit": 64,
+    "spirit": 74,
     "spellPower": 0,
     "schoolPower": null,
     "healing": 0,
-    "spellCrit": 3,
+    "spellCrit": 2,
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 596,
-    "rangedAttackPower": 252,
-    "meleeCrit": 12.55,
+    "attackPower": 666,
+    "rangedAttackPower": 276,
+    "meleeCrit": 12.3,
     "meleeHaste": 0,
-    "rangedCrit": 6.59,
+    "rangedCrit": 2,
     "rangedHaste": 0,
-    "armor": 5463,
-    "defense": 336,
-    "dodge": 5.99,
-    "parry": 12.37,
-    "block": 14.44
+    "armor": 5999,
+    "defense": 360,
+    "dodge": 8.63,
+    "parry": 12.4,
+    "block": 15.4
   },
   "talents": [
     {
@@ -477,6 +499,157 @@
           ]
         }
       ]
+    },
+    {
+      "active": false,
+      "trees": [
+        {
+          "id": 161,
+          "name": "Arms",
+          "points": 11,
+          "talents": [
+            {
+              "id": 105957,
+              "spellId": 16462,
+              "name": "Deflection",
+              "description": "Increases your Parry chance by 5%.",
+              "rank": 5
+            },
+            {
+              "id": 105954,
+              "spellId": 12295,
+              "name": "Improved Tactical Mastery",
+              "description": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances.",
+              "rank": 3
+            },
+            {
+              "id": 105952,
+              "spellId": 12290,
+              "name": "Improved Overpower",
+              "description": "Increases the critical strike chance of your Overpower ability by 50%.",
+              "rank": 2
+            },
+            {
+              "id": 105951,
+              "spellId": 12296,
+              "name": "Anger Management",
+              "description": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%.",
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "id": 164,
+          "name": "Fury",
+          "points": 40,
+          "talents": [
+            {
+              "id": 105939,
+              "spellId": 12320,
+              "name": "Cruelty",
+              "description": "Improves your chance to get a critical strike with melee attacks by 5%.",
+              "rank": 5
+            },
+            {
+              "id": 105937,
+              "spellId": 12322,
+              "name": "Unbridled Wrath",
+              "description": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
+              "rank": 5
+            },
+            {
+              "id": 105953,
+              "spellId": 1323963,
+              "name": "Furious Precision",
+              "description": "Increases your chance to hit with off-hand attacks by 10%.",
+              "rank": 3
+            },
+            {
+              "id": 105934,
+              "spellId": 16487,
+              "name": "Blood Craze",
+              "description": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack.",
+              "rank": 3
+            },
+            {
+              "id": 105931,
+              "spellId": 12317,
+              "name": "Enrage",
+              "description": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+              "rank": 5
+            },
+            {
+              "id": 105933,
+              "spellId": 23584,
+              "name": "Dual Wield Specialization",
+              "description": "Increases the damage done by your off-hand weapon by 25% and the Rage generated by your off-hand attacks by 50%.",
+              "rank": 5
+            },
+            {
+              "id": 113636,
+              "spellId": 1329555,
+              "name": "Reckless Swings",
+              "description": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec.",
+              "rank": 1
+            },
+            {
+              "id": 105932,
+              "spellId": 20502,
+              "name": "Improved Execute",
+              "description": "Reduces the Rage cost of your Execute ability by 5.",
+              "rank": 2
+            },
+            {
+              "id": 105978,
+              "spellId": 20500,
+              "name": "Improved Berserker Rage",
+              "description": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated.",
+              "rank": 2
+            },
+            {
+              "id": 105927,
+              "spellId": 12328,
+              "name": "Death Wish",
+              "description": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec.",
+              "rank": 1
+            },
+            {
+              "id": 113569,
+              "spellId": 1323967,
+              "name": "Gore Drinker",
+              "description": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health.",
+              "rank": 2
+            },
+            {
+              "id": 105977,
+              "spellId": 1310315,
+              "name": "Improved Whirlwind",
+              "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%.",
+              "rank": 2
+            },
+            {
+              "id": 105928,
+              "spellId": 12319,
+              "name": "Flurry",
+              "description": "Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
+              "rank": 3
+            },
+            {
+              "id": 105930,
+              "spellId": 23881,
+              "name": "Bloodthirst",
+              "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 33 and increasing your movement speed by 10% for 10 sec.",
+              "rank": 1
+            }
+          ]
+        },
+        {
+          "id": 163,
+          "name": "Protection",
+          "points": 0,
+          "talents": []
+        }
+      ]
     }
   ],
   "model": {
@@ -528,15 +701,15 @@
       ],
       [
         5,
-        10856
+        22583
       ],
       [
         6,
-        9067
+        29959
       ],
       [
         7,
-        14787
+        13101
       ],
       [
         8,
@@ -544,19 +717,19 @@
       ],
       [
         9,
-        24110
+        22752
       ],
       [
         10,
-        17416
+        29962
       ],
       [
         16,
-        26118
+        744088
       ],
       [
         21,
-        15726
+        20094
       ],
       [
         14,
@@ -564,7 +737,7 @@
       ]
     ]
   },
-  "fetchedAt": 1796495315849,
+  "fetchedAt": 1797287056567,
   "fromCache": true,
   "verify": true,
   "raceRanks": {
@@ -575,5 +748,8 @@
     "server": 101,
     "world": 101
   },
+  "raidClears": [
+    "Onyxia's Lair"
+  ],
   "ninjaLooter": false
 }
