@@ -257,7 +257,7 @@
       "id": 278550,
       "name": "Regent's Veil",
       "quality": "EPIC",
-      "ilvl": 65,
+      "ilvl": 68,
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_plate_raidpaladinhyjalc60_d_01.jpg",
       "setName": null,
       "setPieces": [],
@@ -332,7 +332,7 @@
     }
   ],
   "averageIlvl": 59,
-  "gearscore": 729,
+  "gearscore": 731,
   "stats": {
     "health": 5864,
     "power": 100,
