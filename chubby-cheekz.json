@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1797223652000,
+  "lastLogin": 1797795107000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -270,11 +270,11 @@
       "slot": "MAIN_HAND",
       "slotName": "Main Hand",
       "inventoryType": "WEAPON",
-      "id": 281587,
-      "name": "Greatflank Flayer",
+      "id": 280022,
+      "name": "Scaleguard Scimitar",
       "quality": "RARE",
-      "ilvl": 60,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_sword_36.jpg",
+      "ilvl": 63,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_sword_33.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": "Crusader",
@@ -286,11 +286,11 @@
       "slot": "OFF_HAND",
       "slotName": "Off Hand",
       "inventoryType": "SHIELD",
-      "id": 280063,
-      "name": "Bloodfur Bulwark",
-      "quality": "RARE",
-      "ilvl": 60,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shield_13.jpg",
+      "id": 278992,
+      "name": "Barrow Bastion",
+      "quality": "EPIC",
+      "ilvl": 65,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shield_1h_raidbarrowc60_d_01.jpg",
       "setName": null,
       "setPieces": [],
       "enchant": "Stamina +9",
@@ -332,14 +332,14 @@
     }
   ],
   "averageIlvl": 59,
-  "gearscore": 731,
+  "gearscore": 747,
   "stats": {
-    "health": 5864,
+    "health": 5909,
     "power": 100,
     "powerType": "Rage",
-    "strength": 241,
+    "strength": 236,
     "agility": 106,
-    "stamina": 297,
+    "stamina": 300,
     "intellect": 26,
     "spirit": 74,
     "spellPower": 0,
@@ -349,17 +349,17 @@
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 666,
-    "rangedAttackPower": 276,
+    "attackPower": 670,
+    "rangedAttackPower": 290,
     "meleeCrit": 12.3,
     "meleeHaste": 0,
     "rangedCrit": 2,
     "rangedHaste": 0,
-    "armor": 5999,
-    "defense": 360,
-    "dodge": 8.63,
-    "parry": 12.4,
-    "block": 15.4
+    "armor": 6412,
+    "defense": 363,
+    "dodge": 9.67,
+    "parry": 12.52,
+    "block": 13.52
   },
   "talents": [
     {
@@ -402,7 +402,7 @@
               "id": 105931,
               "spellId": 12317,
               "name": "Enrage",
-              "description": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+              "description": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
               "rank": 5
             }
           ]
@@ -575,7 +575,7 @@
               "id": 105931,
               "spellId": 12317,
               "name": "Enrage",
-              "description": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+              "description": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
               "rank": 5
             },
             {
@@ -729,15 +729,15 @@
       ],
       [
         21,
-        20094
+        28586
       ],
       [
         14,
-        739864
+        744024
       ]
     ]
   },
-  "fetchedAt": 1797287056567,
+  "fetchedAt": 1797815554252,
   "fromCache": true,
   "verify": true,
   "raceRanks": {
