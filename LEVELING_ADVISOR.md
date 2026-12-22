@@ -5,9 +5,9 @@
 
 **Character:** level 60 Troll Warrior · 1059 completed quests · 32 active quests
 
-**Armory fetched:** 2026-12-21 01:12 UTC · **Quest export saved:** 2026-12-05 18:20 UTC
+**Armory fetched:** 2026-12-22 04:04 UTC · **Quest export saved:** 2026-12-05 18:20 UTC
 
-**Weapon:** Scaleguard Scimitar · **Off-hand/shield:** Barrow Bastion
+**Weapon:** Iceblade Hacker · **Off-hand/shield:** Barrow Bastion
 
 ## Suggested next areas
 

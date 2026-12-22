@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1797795107000,
+  "lastLogin": 1797897270000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -112,6 +112,7 @@
       "setName": "Battlegear of Valor",
       "setPieces": [
         16736,
+        16734,
         16737
       ],
       "enchant": null,
@@ -139,15 +140,19 @@
       "slot": "FEET",
       "slotName": "Feet",
       "inventoryType": "FEET",
-      "id": 13381,
-      "name": "Master Cannoneer Boots",
+      "id": 16734,
+      "name": "Boots of Valor",
       "quality": "RARE",
-      "ilvl": 61,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_plate_09.jpg",
-      "setName": null,
-      "setPieces": [],
-      "enchant": "Stamina +7",
-      "enchantId": 929,
+      "ilvl": 59,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_plate_03.jpg",
+      "setName": "Battlegear of Valor",
+      "setPieces": [
+        16736,
+        16734,
+        16737
+      ],
+      "enchant": null,
+      "enchantId": null,
       "gems": [],
       "socketBonus": null
     },
@@ -179,6 +184,7 @@
       "setName": "Battlegear of Valor",
       "setPieces": [
         16736,
+        16734,
         16737
       ],
       "enchant": "Strength +7",
@@ -269,16 +275,16 @@
     {
       "slot": "MAIN_HAND",
       "slotName": "Main Hand",
-      "inventoryType": "WEAPON",
-      "id": 280022,
-      "name": "Scaleguard Scimitar",
+      "inventoryType": "WEAPONMAINHAND",
+      "id": 13952,
+      "name": "Iceblade Hacker",
       "quality": "RARE",
-      "ilvl": 63,
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_sword_33.jpg",
+      "ilvl": 62,
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_axe_03.jpg",
       "setName": null,
       "setPieces": [],
-      "enchant": "Crusader",
-      "enchantId": 1900,
+      "enchant": null,
+      "enchantId": null,
       "gems": [],
       "socketBonus": null
     },
@@ -332,14 +338,14 @@
     }
   ],
   "averageIlvl": 59,
-  "gearscore": 747,
+  "gearscore": 745,
   "stats": {
-    "health": 5909,
+    "health": 5669,
     "power": 100,
     "powerType": "Rage",
-    "strength": 236,
-    "agility": 106,
-    "stamina": 300,
+    "strength": 250,
+    "agility": 111,
+    "stamina": 284,
     "intellect": 26,
     "spirit": 74,
     "spellPower": 0,
@@ -349,17 +355,17 @@
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 670,
-    "rangedAttackPower": 290,
-    "meleeCrit": 12.3,
+    "attackPower": 684,
+    "rangedAttackPower": 286,
+    "meleeCrit": 12.55,
     "meleeHaste": 0,
     "rangedCrit": 2,
     "rangedHaste": 0,
-    "armor": 6412,
-    "defense": 363,
-    "dodge": 9.67,
-    "parry": 12.52,
-    "block": 13.52
+    "armor": 6408,
+    "defense": 365,
+    "dodge": 10,
+    "parry": 12.6,
+    "block": 12.6
   },
   "talents": [
     {
@@ -486,7 +492,7 @@
               "id": 105962,
               "spellId": 16538,
               "name": "Bastion",
-              "description": "Increases all damage you deal by 10% while a shield is equipped.",
+              "description": "Increases all Physical damage you deal by 10% while a shield is equipped.",
               "rank": 5
             },
             {
@@ -713,7 +719,7 @@
       ],
       [
         8,
-        17739
+        29960
       ],
       [
         9,
@@ -729,22 +735,23 @@
       ],
       [
         21,
-        28586
+        28782
       ],
       [
         14,
         744024
       ]
-    ]
+    ],
+    "guess": true
   },
-  "fetchedAt": 1797815554252,
+  "fetchedAt": 1797912295628,
   "fromCache": true,
   "verify": true,
   "raceRanks": {
     "cls": "warrior",
     "region": "us",
     "ruleset": "normal",
-    "at": 1796485242406,
+    "at": 1796438820000,
     "server": 101,
     "world": 101
   },
@@ -754,7 +761,7 @@
   "ninjaLooter": false,
   "ladder": {
     "path": "/leaderboard/warrior",
-    "rank": 47704,
-    "total": 94900
+    "rank": 60308,
+    "total": 116721
   }
 }
