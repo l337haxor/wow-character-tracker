@@ -1,13 +1,13 @@
 {
   "chubby-cheekz.json": {
     "name": "Chubby Cheekz",
-    "outcome": "character_changed",
+    "outcome": "cached_unchanged",
     "source_fetched_at": 1797815554252,
     "source_from_cache": true,
-    "character_changed": true,
+    "character_changed": false,
     "last_error": null,
     "last_error_at": null,
     "last_successful_published_snapshot": "2026-12-21T19:17:53Z",
-    "last_successful_check": "2026-12-21T19:17:53Z"
+    "last_successful_check": "2026-12-22T01:39:49Z"
   }
 }
