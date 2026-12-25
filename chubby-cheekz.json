@@ -12,7 +12,7 @@
   "guild": "WASTEMANS",
   "guildSlug": "wastemans",
   "guildServer": null,
-  "lastLogin": 1798043205000,
+  "lastLogin": 1798161546000,
   "region": "us",
   "server": "normal",
   "serverName": null,
@@ -95,8 +95,8 @@
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_plate11.jpg",
       "setName": null,
       "setPieces": [],
-      "enchant": null,
-      "enchantId": null,
+      "enchant": "Stamina +8",
+      "enchantId": 908,
       "gems": [],
       "socketBonus": null
     },
@@ -151,8 +151,8 @@
         16734,
         16737
       ],
-      "enchant": null,
-      "enchantId": null,
+      "enchant": "Speed Increase",
+      "enchantId": 8737,
       "gems": [],
       "socketBonus": null
     },
@@ -167,8 +167,8 @@
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_17.jpg",
       "setName": null,
       "setPieces": [],
-      "enchant": "Strength +5",
-      "enchantId": 856,
+      "enchant": "Stamina +9",
+      "enchantId": 1886,
       "gems": [],
       "socketBonus": null
     },
@@ -187,8 +187,8 @@
         16734,
         16737
       ],
-      "enchant": "Strength +7",
-      "enchantId": 927,
+      "enchant": "Strength +10",
+      "enchantId": 8207,
       "gems": [],
       "socketBonus": null
     },
@@ -267,8 +267,8 @@
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_plate_raidpaladinhyjalc60_d_01.jpg",
       "setName": null,
       "setPieces": [],
-      "enchant": null,
-      "enchantId": null,
+      "enchant": "+5 Agility",
+      "enchantId": 7667,
       "gems": [],
       "socketBonus": null
     },
@@ -340,12 +340,12 @@
   "averageIlvl": 60,
   "gearscore": 771,
   "stats": {
-    "health": 5879,
+    "health": 6134,
     "power": 100,
     "powerType": "Rage",
-    "strength": 251,
-    "agility": 111,
-    "stamina": 298,
+    "strength": 249,
+    "agility": 116,
+    "stamina": 315,
     "intellect": 26,
     "spirit": 74,
     "spellPower": 0,
@@ -355,15 +355,15 @@
     "spellHaste": 0,
     "spellPenetration": 0,
     "manaRegen": 0,
-    "attackPower": 704,
-    "rangedAttackPower": 304,
-    "meleeCrit": 12.59,
+    "attackPower": 700,
+    "rangedAttackPower": 314,
+    "meleeCrit": 12.84,
     "meleeHaste": 0,
     "rangedCrit": 2,
     "rangedHaste": 0,
-    "armor": 6339,
+    "armor": 6349,
     "defense": 366,
-    "dodge": 10.04,
+    "dodge": 10.29,
     "parry": 10.64,
     "block": 12.64
   },
@@ -751,9 +751,8 @@
     ],
     "guess": true
   },
-  "fetchedAt": 1798043908841,
+  "fetchedAt": 1798209748089,
   "fromCache": true,
-  "verify": true,
   "raceRanks": {
     "cls": "warrior",
     "region": "us",
@@ -768,7 +767,7 @@
   "ninjaLooter": false,
   "ladder": {
     "path": "/leaderboard/warrior",
-    "rank": 50880,
-    "total": 133679
+    "rank": 52207,
+    "total": 134281
   }
 }
